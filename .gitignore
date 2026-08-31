@@ -1,0 +1,10 @@
+﻿# OS junk
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# CATIA temp/lock files
+~$*
+*.CATPart.lock
+*.CATProduct.lock
+*.bak
