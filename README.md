@@ -9,7 +9,7 @@ Independent structural design of a CASA CN-235-reference wing box in CATIA V5: S
 
 ## Overview
 
-The wing of the CASA CN-235 has three visually distinct sections: A rectangular section starting from the root, then a tapered middle section, and then finally, a tapered tip section. This design exercise extends that logic further: Each spar (front and rear) is manufactured as three discrete pieces — a constant-chord center-section from the root to the s1 station (4.2 m), a middle-wing piece from s1 to s2, and an outer-wing piece from s2 to the tip — joined by two bolted splice doubler joints at s1 and s2. Front and rear spars are chordwise-located at 18% and 62% of local chord (a torque box ~44% of local chord, sitting just aft of the ~30%-chord thickness peak of both root and tip airfoils). The layout carries 27 rib stations across the half-span, with the outer mold line lofted between a NACA 23015 root and NACA 23012 tip.
+The wing of the CASA CN-235 has three visually distinct sections: A rectangular section starting from the root, then a tapered middle section, and then finally, a tapered tip section. This design exercise extends that logic further: Each spar (front and rear) is manufactured as three discrete pieces — a constant-chord center-section from the root to the s1 station (4.2 m), a middle-wing piece from s1 to s2, and an outer-wing piece from s2 to the tip — joined by two splice stations (s1 and s2), each with a bolted joint on both front and rear spar. Front and rear spars are chordwise-located at 18% and 62% of local chord (a torque box ~44% of local chord, sitting just aft of the ~30%-chord thickness peak of both root and tip airfoils). The layout carries 27 rib stations across the half-span, with the outer mold line lofted between a NACA 23015 root and NACA 23012 tip.
 
 <p align="center">
   <img src="Figures/fig1_full_wingbox_assembly.png" width="700"><br>
@@ -29,13 +29,13 @@ Root shear and bending moment were obtained by numerically integrating the net s
 
 | Quantity | Value |
 |---|---|
-| Root shear (design maximum) | 37.05 kN |
-| Root bending moment (design peak) | 216.84 kN·m |
-| Shear at engine station (3.5 m), inboard / outboard | 21.74 kN / 31.54 kN |
-| Wing self-weight (distributed) | 665 kg |
-| Root fuel cell | 834 kg |
-| Auxiliary fuel cell | 1,274 kg |
-| Engine point load | 1,000 kg @ 3.5 m |
+| Root Shear (Design Maximum) | 37.05 kN |
+| Root Bending Moment (Design Peak) | 216.84 kN·m |
+| Shear at Engine Station (3.5 m), Inboard / Outboard | 21.74 kN / 31.54 kN |
+| Wing Self-Weight (Distributed) | 665 kg |
+| Root Fuel Cell | 834 kg |
+| Auxiliary Fuel Cell | 1,274 kg |
+| Engine Point Load | 1,000 kg @ 3.5 m |
 
 </div>
 
@@ -56,14 +56,14 @@ The engine load produces a genuine step discontinuity in shear at the 3.5 m stat
   <em>Fig. 5 — Spar Splice Joints: Bolted Doubler Zones and Taper Transitions.</em>
 </p>
 
-**Ribs:** 27 stations across the half-span. Ribs don't carry spanwise bending, that's the spars' job. The role of the ribs is maintaining airfoil shape, transferring local skin/fuel-pressure loads into the spars, and stabilizing the skin and spar webs against local buckling by limiting unsupported panel length. Lightening pockets keep a 30 mm minimum material margin around the full perimeter and a minimum 30 mm corner fillet (larger radii used where local geometry allows). Sealed (unpocketed) boundary ribs sit at 3.0 m, 3.5 m, 4.0 m, 12.2 m, 12.5 m, and 12.87 m.
+**Ribs:** 27 stations across the half-span. Ribs don't carry spanwise bending; that's the spars' job. The role of the ribs is maintaining airfoil shape, transferring local skin/fuel-pressure loads into the spars, and stabilizing the skin and spar webs against local buckling by limiting unsupported panel length. Lightening pockets keep a 30 mm minimum material margin around the full perimeter and a minimum 30 mm corner fillet (larger radii used where local geometry allows). Sealed (unpocketed) boundary ribs sit at 3.0 m, 3.5 m, 4.0 m, 12.2 m, 12.5 m, and 12.87 m.
 
 <p align="center">
   <img src="Figures/fig6_rib_array.png" width="700"><br>
   <em>Fig. 6 — Full 27-Station Rib Layout.</em>
 </p>
 
-The root rib (0.050 m) is deliberately excluded from the sealed-rib set shown below. As the main fuel tank is integral to the center-section and continuous across the aircraft centerline, so the root rib isn't a tank-end boundary at all. It functions instead as a load-introduction and shape-retaining member at the wing-to-fuselage interface.
+The root rib (0.050 m) is deliberately excluded from the sealed-rib set shown below. Since the main fuel tank is integral to the center-section and continuous across the aircraft centerline, so the root rib isn't a tank-end boundary at all. It functions instead as a load-introduction and shape-retaining member at the wing-to-fuselage interface.
 
 <p align="center">
   <img src="Figures/fig7_sealed_ribs_fuel_tanks.png" width="700"><br>
